@@ -5,7 +5,7 @@ description: Grilling session that challenges your plan against the existing dom
 
 <what-to-do>
 
-Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer, the implication of choosing it (what it locks in, what it forecloses, what changes downstream), and a real-world example from this user's codebase that grounds the recommendation in code they've already written.
 
 Ask the questions one at a time, waiting for feedback on each question before continuing.
 
